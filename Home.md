@@ -20,7 +20,6 @@ Crypto4asset protocol real asset can be set up in a digital form and be traded o
 5. Protocol Development
 To build the Crypto4Asset protocol and strengthen the network effect, there will be a digital token issued. This token is called the Crypto4Asset token (DDRA) and will be distributed through a contribution period.  
 6. Digital Token
-The token would be issued using ICO as a vehicle according to the latest SEC regulations and updates.  Registration for Pre-sale of the DDRA token will begin September 15, 2017 with official launch of ICO on October 2, 2017.
-
+The token would be issued using ICO as a vehicle according to the latest SEC regulations and updates.  
 
 
